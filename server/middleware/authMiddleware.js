@@ -1,7 +1,6 @@
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
-// Verify JWT token — protects any route it's applied to
 const protect = async (req, res, next) => {
   let token;
 
